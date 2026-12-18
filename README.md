@@ -1,7 +1,7 @@
 # IPTV 自动更新
 
-### 更新于 2026-12-18 05:47:28 CST
+### 更新于 2026-12-18 08:07:08 CST
 
 ### 包含格式:
-- [M3U播放列表](MiGu.m3u)（MiGu.M3U）
-- [TXT播放列表](MiGu.txt)（MiGu.TXT）
+- [M3U播放列表](LiTV.m3u)（LiTV.M3U）
+- [TXT播放列表](LiTV.txt)（LiTV.TXT）
